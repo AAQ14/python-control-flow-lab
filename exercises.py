@@ -64,7 +64,9 @@ check_letter()
 
 def check_voting_eligibility():
     # Your control flow logic goes here
-    age = int(input("please enter your age: "))
+    age = 0
+    while age <=0:
+        age = int(input("please enter your age: "))
     try:
         if(age< 0):
             print("Age can't be less than 0")
